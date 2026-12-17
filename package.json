@@ -12,5 +12,9 @@
     "express": "^4.19.2",
     "pg": "^8.11.5"
   },
-  "license": "ISC"
+  "license": "ISC",
+  "scripts": {
+    "dev": "node dev",
+    "test": "node test"
+  }
 }
